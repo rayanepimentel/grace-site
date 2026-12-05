@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { FaRobot, FaChartLine, FaCode, FaLightbulb, FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
 import Hero from '../components/Hero';
+import { publicAsset } from '../utils/publicAsset';
 
 
 export default function Home() {
@@ -50,7 +51,7 @@ export default function Home() {
               className="flex justify-center"
             >
               <Image
-                src="/assets/img/masonry-portfolio/grace/2.png"
+                src={publicAsset('/assets/img/masonry-portfolio/grace/2.png')}
                 alt="Imagem do Projeto GRACE"
                 width={500}
                 height={400}
@@ -99,7 +100,7 @@ export default function Home() {
             >
               <div className="flex justify-center mb-4">
                 <Image
-                  src="/assets/parcerias/meninasDigitais.png"
+                  src={publicAsset('/assets/parcerias/meninasDigitais.png')}
                   alt="Logo Meninas Digitais"
                   width={120}
                   height={120}
@@ -123,7 +124,7 @@ export default function Home() {
             >
               <div className="flex justify-center mb-4">
                 <Image
-                  src="/assets/parcerias/logoICMC.png"
+                  src={publicAsset('/assets/parcerias/logoICMC.png')}
                   alt="Logo ICMC"
                   width={120}
                   height={120}
@@ -147,7 +148,7 @@ export default function Home() {
             >
               <div className="flex justify-center mb-4">
                 <Image
-                  src="/assets/parcerias/logoSBC.png"
+                  src={publicAsset('/assets/parcerias/logoSBC.png')}
                   alt="Logo SBC"
                   width={120}
                   height={120}
@@ -264,7 +265,7 @@ export default function Home() {
               <a href="https://www.instagram.com/p/DL6VD6SsrYI" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/instagram/post4.png"
+                    src={publicAsset('/assets/img/instagram/post4.png')}
                     alt="Semifinalistas TechSchool"
                     width={400}
                     height={300}
@@ -288,7 +289,7 @@ export default function Home() {
               <a href="https://www.instagram.com/p/DKvdY7AR_0e/?img_index=1" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/instagram/post1.png"
+                    src={publicAsset('/assets/img/instagram/post1.png')}
                     alt="Menção Honrosa INTERPRET"
                     width={400}
                     height={300}
@@ -312,7 +313,7 @@ export default function Home() {
               <a href="https://www.instagram.com/p/C7zIqT0qWEf" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/instagram/post6.png"
+                    src={publicAsset('/assets/img/instagram/post6.png')}
                     alt="Semifinal Technovation Girls"
                     width={400}
                     height={300}
@@ -347,7 +348,7 @@ export default function Home() {
             >
               <div className="relative overflow-hidden rounded-xl mb-4">
                 <Image
-                  src="/assets/img/pesquisa/2.png"
+                  src={publicAsset('/assets/img/pesquisa/2.png')}
                   alt="Avaliação de Metodologias"
                   width={400}
                   height={300}
@@ -377,7 +378,7 @@ export default function Home() {
             >
               <div className="relative overflow-hidden rounded-xl mb-4">
                 <Image
-                  src="/assets/img/pesquisa/1.png"
+                  src={publicAsset('/assets/img/pesquisa/1.png')}
                   alt="Artigo SBC"
                   width={400}
                   height={300}
@@ -405,7 +406,7 @@ export default function Home() {
             >
               <div className="relative overflow-hidden rounded-xl mb-4">
                 <Image
-                  src="/assets/img/pesquisa/3.png"
+                  src={publicAsset('/assets/img/pesquisa/3.png')}
                   alt="Pesquisa 3"
                   width={400}
                   height={300}
@@ -444,7 +445,7 @@ export default function Home() {
               <a href="https://www.bancadejornalistas.com.br/mentoria-contribua-para-que-garotas-criem-aplicativos-em-escola-de-verao-na-usp" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img1.png"
+                    src={publicAsset('/assets/img/midia/img1.png')}
                     alt="Mentoria em Escola de Verão"
                     width={400}
                     height={300}
@@ -468,7 +469,7 @@ export default function Home() {
               <a href="https://www.f3noticias.com.br/meninas-em-franca-podem-ajudar-a-formar-nova-geracao-de-mulheres-lideres-de-tecnologia/" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img2.png"
+                    src={publicAsset('/assets/img/midia/img2.png')}
                     alt="Meninas líderes em tecnologia"
                     width={400}
                     height={300}
@@ -492,7 +493,7 @@ export default function Home() {
               <a href="https://www.dsvc.com.br/2021/01/oportunidade-na-usp-garotas-de-10-a-18-anos-podem-criar-aplicativos/" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img3.png"
+                    src={publicAsset('/assets/img/midia/img3.png')}
                     alt="Oportunidade na USP"
                     width={400}
                     height={300}
@@ -516,7 +517,7 @@ export default function Home() {
               <a href="https://techbreak.ig.com.br/evento-busca-voluntarios-para-formar-nova-geracao-de-mulheres-na-tecnologia/" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img4.png"
+                    src={publicAsset('/assets/img/midia/img4.png')}
                     alt="Evento busca voluntários"
                     width={400}
                     height={300}
@@ -540,7 +541,7 @@ export default function Home() {
               <a href="https://brasilescola.uol.com.br/noticias/usp-sao-carlos-oferece-curso-gratuitogarotas-aprenderem-aplicativos/3123900.html" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img5.png"
+                    src={publicAsset('/assets/img/midia/img5.png')}
                     alt="Curso gratuito USP"
                     width={400}
                     height={300}
@@ -564,7 +565,7 @@ export default function Home() {
               <a href="https://www.jornalrmc.com.br/ajude-a-formar-a-proxima-geracao-de-mulheres-lideres-em-tecnologia/" target="_blank" rel="noopener noreferrer">
                 <div className="relative overflow-hidden rounded-xl mb-4">
                   <Image
-                    src="/assets/img/midia/img6.png"
+                    src={publicAsset('/assets/img/midia/img6.png')}
                     alt="Formar mulheres líderes"
                     width={400}
                     height={300}
