@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true }, // o otimizador de imagens do Next precisa de servidor
   basePath,
   assetPrefix: basePath || undefined,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
 };
 
 export default nextConfig;

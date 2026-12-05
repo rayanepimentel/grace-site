@@ -4,12 +4,13 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { FaBook, FaFileAlt, FaExternalLinkAlt } from 'react-icons/fa';
 import HeroAcoes from '../../components/HeroAcoes';
+import { publicAsset } from '../../utils/publicAsset';
 
 const publications = [
   {
     title: 'Avaliação de Metodologias para Inclusão Digital',
     description: 'Dissertação de Mestrado/Trabalho Científico (USP)',
-    image: '/assets/img/pesquisa/2.png',
+    image: publicAsset('/assets/img/pesquisa/2.png'),
     year: '2024',
     type: 'Dissertação de Mestrado',
     link: 'https://bdta.abcd.usp.br/directbitstream/aabe7b9b-5fbe-422d-8c22-1323c30ce073/Valerio_Marcelo.pdf',
@@ -17,7 +18,7 @@ const publications = [
   {
     title: 'Artigo SBC - Experiências em TI',
     description: 'Publicação no Workshop sobre Informática na Tecnologia',
-    image: '/assets/img/pesquisa/1.png',
+    image: publicAsset('/assets/img/pesquisa/1.png'),
     year: '2018',
     type: 'Artigo Científico',
     link: 'https://sol.sbc.org.br/index.php/wit/article/view/3397',
@@ -25,7 +26,7 @@ const publications = [
   {
     title: 'Ações para a Inclusão Feminina na Era Digital',
     description: 'Despertando o Interesse em Programação - Trabalho de pesquisa da equipe GRACE',
-    image: '/assets/img/pesquisa/3.png',
+    image: publicAsset('/assets/img/pesquisa/3.png'),
     year: '2018',
     type: 'Artigo Científico',
     link: 'https://www.researchgate.net/profile/Maria-Lydia-Fioravanti/publication/329360584_Acoes_para_a_Inclusao_Feminina_na_Era_Digital_Despertando_o_Interesse_em_Programacao/links/5c044c5192851c63cab62333/Acoes-para-a-Inclusao-Feminina-na-Era-Digital-Despertando-o-Interesse-em-Programacao.pdf',

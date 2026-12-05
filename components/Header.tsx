@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { FiMenu, FiX, FiChevronDown } from 'react-icons/fi';
+import { publicAsset } from '../utils/publicAsset';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -92,7 +93,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
-              src="/assets/img/grace-logo.jpg"
+              src={publicAsset('/assets/img/grace-logo.jpg')}
               alt="GRACE Logo"
               width={140}
               height={70}
